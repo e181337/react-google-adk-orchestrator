@@ -1,0 +1,36 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# ADK runtime data
+.adk/
+agents/.adk/
+
+# IDEs
+.idea/
+.vscode/
+
+# Logs and local artifacts
+*.log
+tmp/
+temp/
